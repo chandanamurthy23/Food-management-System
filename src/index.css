@@ -1,0 +1,24 @@
+root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --text:#0f172a;
+  --brand:#22c55e;
+  --brand-2:#16a34a;
+  --chip:#eef2ff;
+  --chip-text:#374151;
+  --danger:#ef4444;
+  --shadow: 0 8px 24px rgba(15,23,42,.08);
+}
+
+*{ box-sizing:border-box }
+html,body,#root{ height:100% }
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background:linear-gradient(180deg, #f7fafc, #eef2ff 60%, #f8fafc);
+}
+a{ color:inherit; text-decoration:none }
+button{ cursor:pointer; border:none; }
+input{ outline:none; }
